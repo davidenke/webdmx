@@ -16,7 +16,7 @@ jobs:
       branch: ${{ steps.bump.outputs.branch }}
     steps:
       - id: bump
-        uses: enke-dev/bumper@e2f786da90d2250fbe76dc89c709819e44433b81 # 0.21.2
+        uses: enke-dev/bumper@c2312e6ee7d683839ae7a731d174329763614156 # 0.22.0
         with:
           skip: github-actions # GITHUB_TOKEN can't push .github/workflows/ changes
           pr-labels: dependencies
